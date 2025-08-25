@@ -1,0 +1,15 @@
+{
+  "name": "chess-moves-cli",
+  "version": "1.0.0",
+  "description": "Console app to list legal moves for Pawn, King, Queen on an empty board (8x8).",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js \"$PIECE,$SQUARE\"",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Amit",
+  "license": "ISC"
+}
